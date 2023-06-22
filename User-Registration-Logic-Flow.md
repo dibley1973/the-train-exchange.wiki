@@ -6,7 +6,8 @@ This page contains the logic flow for the user registration screen.
 flowchart TD
 enter-username[Enter Username] --> enter-email-address[Enter Email Address]
 enter-email-address --> enter-password[Enter Password]
-enter-password --> enter-password-confirmation[Enter Password Confirmation]
+enter-email-address --> enter-date-of-birth[Enter Date of Birth]
+enter-date-of-birth --> enter-password-confirmation[Enter Password Confirmation]
 enter-password-confirmation --> click-register[Click Register]
 click-register --> ui-validates-fields[UI Validates Fields]
 ui-validates-fields --> fields-are-valid-client{Fields are Valid?}
