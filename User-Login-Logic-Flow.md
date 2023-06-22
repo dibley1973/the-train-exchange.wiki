@@ -19,6 +19,6 @@ too-many-failed-logins -- No --> server-locks-account[Server Locks Account]
 server-locks-account --> server-returns-401-to-client
 server-returns-401-to-client --> display-login-error[Display Login Error]
 display-login-error --> user-updates-fields
-credentials-are-valid-server -- Yes --> server-returns-logged-in-user-details-to-client[Server Returns Logged In User Details To Client]
+credentials-are-valid-server -- Yes --> server-returns-logged-in-user-details-to-client[Server Returns 200-OK, and Logged In User Details To Client]
 server-returns-logged-in-user-details-to-client --> client-navigates-to-profile-page[Client Navigates To Profile Page]
 ```
