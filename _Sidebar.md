@@ -1,8 +1,10 @@
 * [Home](/)
   * Standards
   * Project Definitions
+    * [Definition of Ready](Definition-of-Ready)
     * [Definition of Done](Definition-of-Done)
-
+  * [Coding Standards](Coding-Standards)
+  * [Architecture](Architecture)
 
 <ul>
   <li>[Home](Home)
