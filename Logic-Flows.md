@@ -1,0 +1,1 @@
+This section of the wiki will contain logic flows for different pages of the application
