@@ -1,5 +1,6 @@
 * [Home](/)
   * Standards
+    * [Branching Strategy](Branching-Strategy)
   * Project Definitions
     * [Definition of Ready](Definition-of-Ready)
     * [Definition of Done](Definition-of-Done)
