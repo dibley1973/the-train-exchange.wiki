@@ -1,4 +1,4 @@
-* [Home](/)
+* [Home](Home)
   * Standards
     * [Branching Strategy](Branching-Strategy)
   * Project Definitions
