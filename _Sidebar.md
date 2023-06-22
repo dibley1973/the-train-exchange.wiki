@@ -9,4 +9,4 @@
     * [Tech Stack](Tech-Stack)
   * [Logic flows](Logic-Flows)
     * [User Registration Logic Flow](User-Registration-Logic-Flow)
-    * [User LoginLogic Flow](User-Login-Logic-Flow)
+    * [User Login Logic Flow](User-Login-Logic-Flow)
