@@ -14,4 +14,11 @@ fields-are-valid-client -- No --> display-validation-warnings[Display Validation
 fields-are-valid-client -- Yes --> form-data-sent-to-server[Form Data Sent To Server API]
 display-validation-warnings --> user-updates-fields[User Updates Fields]
 user-updates-fields --> click-register
+form-data-sent-to-server --> server-checks-email-uniqueness[Server Checks Email Address Uniqueness]
+server-checks-email-uniqueness --> email-is-unique{Email is unique?}
+email-is-unique -- No -->  server-returns-400-bad-request-to-client[Server returns Bad request 400 to client with message about email address]
+email-is-unique -- Yes --> server-checks-username-uniqueness[Server Checks Username Uniqueness]
+server-returns-400-bad-request-to-client --> display-registration-error[Display Registration Error]
+display-registration-error --> user-updates-fields
+
 ```
