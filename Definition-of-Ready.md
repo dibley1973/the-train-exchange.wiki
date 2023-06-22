@@ -40,4 +40,4 @@ This covers all criteria we as a team feel we need to begin work upon a given PB
 
 ### Optional
 This covers other fields which can be useful when selecting the next work item to begin.
- -  Include screen shots of issues, (Obfuscate / redact personal / patient information were appropriate)
+ -  Include screen shots of issues, (Obfuscate / redact personal / user information were appropriate)
