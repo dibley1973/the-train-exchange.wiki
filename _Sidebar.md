@@ -6,3 +6,4 @@
     * [Definition of Done](Definition-of-Done)
   * [Coding Standards](Coding-Standards)
   * [Architecture](Architecture)
+  * [Logic flows](Logic-Flows)
