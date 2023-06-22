@@ -7,8 +7,8 @@ A rough guide..
 A single-page application style
 * HTML
 * CSS (or SASS or LESS?)
-* Vue.js (Vue 3)
-* Vuetify (Vue 3)
+* Either Vue.js (Vue 3) with Vuetify (Vue 3), or
+* React
 
 ## Backend Server
 * Web API - C# ASP.Net MVC/WEB API
