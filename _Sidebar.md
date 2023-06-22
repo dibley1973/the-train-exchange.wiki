@@ -1,4 +1,8 @@
 * [Home](/)
+  * Standards
+  * Project Definitions
+    * [Definition of Done](Definition-of-Done)
+
 
 <ul>
   <li>[Home](Home)
