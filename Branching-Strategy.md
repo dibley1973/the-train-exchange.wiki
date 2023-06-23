@@ -34,14 +34,21 @@ gitGraph
     branch "feature #1"
     commit
     commit
+    checkout develop
+    branch "feature #2"
     commit
+    checkout develop
+    merge "feature #2"
+    checkout "feature #1"
+    commit
+    merge develop
     checkout develop
     merge "feature #1"
     checkout main
-    branch "Hotfix #1"
+    branch "Hotfix #11"
     commit
     checkout main
-    merge "Hotfix #1"
+    merge "Hotfix #11"
 ```
 
 ## Branch name format
