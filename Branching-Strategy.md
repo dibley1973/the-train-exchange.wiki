@@ -43,3 +43,27 @@ gitGraph
     checkout main
     merge "Hotfix #1"
 ```
+
+## Branch name format
+
+The suggested format for branch names is:
+<branch-type-prefix>/<issue-number>_description-of-the-work
+
+### Branch Type Prefix
+Refer to the branch prefixes in the table above. In some IDEs the prefix will be shown as a folder, allowing similarly prefixed branches to be grouped together.
+
+### Forward Slash
+What it says on the tin. The slash delimits for the folder from the rest of the branch name.
+
+### Issue Number
+Relates to the number of the issue the branch is for
+
+## Underscore
+The underscore character
+
+### Description of the Work
+What is says on the tin. A short but descriptive summary of the feature or bug
+
+### Example
+feature/25_add-sorting-for-user-list
+hotfix/99_fix-failing-user-search
