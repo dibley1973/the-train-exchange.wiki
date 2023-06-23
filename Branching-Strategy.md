@@ -45,10 +45,14 @@ gitGraph
     checkout develop
     merge "feature #1"
     checkout main
+    merge develop
+    commit id: "Tag: 1.0.1"
+    checkout main
     branch "Hotfix #11"
     commit
     checkout main
     merge "Hotfix #11"
+    checkout develop
 ```
 
 ## Branch name format
