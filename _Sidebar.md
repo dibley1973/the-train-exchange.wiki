@@ -10,4 +10,3 @@
   * [Logic flows](Logic-Flows)
     * [User Registration Logic Flow](User-Registration-Logic-Flow)
     * [User Login Logic Flow](User-Login-Logic-Flow)
-  * [UX flow diagram](UX flow diagram)
