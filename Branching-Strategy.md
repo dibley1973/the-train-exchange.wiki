@@ -52,6 +52,7 @@ gitGraph
     commit
     checkout main
     merge "Hotfix #11"
+    commit id: "Tag: 1.0.2"
     checkout develop
 ```
 
