@@ -28,7 +28,7 @@ TBC - This is a live document, and work in progress! It welcomes contributions f
 ```mermaid
 gitGraph
     commit id: "Initial Commit"
-    commit id: "Tag: 1.0.0"
+    commit tag: "1.0.0"
     branch develop
     commit
     branch "feature #1"
@@ -45,14 +45,14 @@ gitGraph
     checkout develop
     merge "feature #1"
     checkout main
-    merge develop
-    commit id: "Tag: 1.0.1"
+    merge develop id: "pull request"
+    commit tag: "1.0.1"
     checkout main
     branch "Hotfix #11"
     commit
     checkout main
     merge "Hotfix #11"
-    commit id: "Tag: 1.0.2"
+    commit tag: "1.0.2"
     checkout develop
 ```
 
