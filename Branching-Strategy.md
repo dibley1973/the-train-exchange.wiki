@@ -76,5 +76,6 @@ The underscore character
 What is says on the tin. A short but descriptive summary of the feature or bug
 
 ### Example
-feature/25_add-sorting-for-user-list
-hotfix/99_fix-failing-user-search
+
+- feature/25_add-sorting-for-user-list
+- hotfix/99_fix-failing-user-search
