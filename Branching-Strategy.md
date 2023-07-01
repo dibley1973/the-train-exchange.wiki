@@ -97,18 +97,31 @@ Commits to git should be in the format:
 ### example:
 `#456 - bugfix - (UI, API and Domain) - fix issues where logged in used is shown as logged out`
 
-Where:
+Where the segments are defined as:
 
 | Segment | Description | Example |
 | ------- | ----------- | ------- |
 | # | Always a hash, so the issue number will link||
 | Issue number | Follow the hash immediately with the commit number so commit messages can be linked to the parent issue | 456 |
-| Type | The type of action the commit is for. See Type table. | `bugfix`, or `merge` |
-| Scope | The scope of the solution which is covered for the commit. Wrapped in parenthesis. Multiple areas can be specified. "All" can be specified if the whole stack is affected by the commit | (infrastructure) |
-| Comment | A descriptive comment for what the commit contains |  |
+| Type | The type of action the commit is for. See Type table. Written in lower case. | `bugfix`, or `merge` |
+| Scope | The scope of the solution which is covered for the commit. Wrapped in parenthesis. Multiple areas can be specified. "all" can be specified if the whole stack is affected by the commit. Written in lowercase | (infrastructure) |
+| Comment | A descriptive comment for what the commit contains. Use full English. Capitalisation and punctuation is preferred. | Merge from `develop` into `main` |
 
 ### Type
-
+| Type | Description |
+|------|-------------|
+| bugfix | A change to fix a bug in the `develop`, a collab or a feature branch. |
+| build | A change to build configuration or frameworks. NPM, etc. |
+| config | A change to configuration settings |
+| docs | A change to documentation |
+| feature | A change which introduced a new feature |
+| hot fix | A bug fix to the main or release branch |
+| perf | A change to improve performance |
+| merge | A merge from one branch to another |
+| refactor | Refactoring, for example changing code structure without changing behviour |
+| style | A change to the appearance of the UI |
+| test | A change to a test, unit, integration, UI |
+|  |  |
 
 ### Scope
 
