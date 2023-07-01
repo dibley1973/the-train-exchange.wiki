@@ -121,7 +121,14 @@ Where the segments are defined as:
 | refactor | Refactoring, for example changing code structure without changing behviour |
 | style | A change to the appearance of the UI |
 | test | A change to a test, unit, integration, UI |
-|  |  |
 
 ### Scope
-
+| Scope | Description |
+|-------|-------------|
+| all | Covers all areas of the stack, from UI to database |
+| api | Changes to the API layer |
+| database | Changes to the database |
+| domain | Changes to the domain layer |
+| infrastructure | Changes to the infrastructure layer |
+| tests | change to the test projects |
+| ui | Changes to the UI layer |
