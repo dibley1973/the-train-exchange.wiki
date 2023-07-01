@@ -59,7 +59,7 @@ gitGraph
 ## Branch name format
 
 The suggested format for branch names is:
-<branch-type-prefix>/<issue-number>_description-of-the-work
+`<branch-type-prefix>/<issue-number>_description-of-the-work`
 
 ### Branch Type Prefix
 Refer to the branch prefixes in the table above. In some IDEs the prefix will be shown as a folder, allowing similarly prefixed branches to be grouped together.
@@ -80,3 +80,35 @@ What is says on the tin. A short but descriptive summary of the feature or bug
 
 - feature/25_add-sorting-for-user-list
 - hotfix/99_fix-failing-user-search
+
+
+# Commits
+## General Rules:
+* Commit messages should include the issue number with a `#` so to be able to link to the associated issue
+* Commit messages should be descriptive enough to describe the change but not too wordy
+* Commit messages should include the type of the change.
+* Commit messages should include the scope of the change
+
+
+## Commit Format
+Commits to git should be in the format:
+`#<issue-number> - type - (scope) - comment`
+
+### example:
+`#456 - bugfix - (UI, API and Domain) - fix issues where logged in used is shown as logged out`
+
+Where:
+
+| Segment | Description | Example |
+| ------- | ----------- | ------- |
+| # | Always a hash, so the issue number will link||
+| Issue number | Follow the hash immediately with the commit number so commit messages can be linked to the parent issue | 456 |
+| Type | The type of action the commit is for. See Type table. | `bugfix`, or `merge` |
+| Scope | The scope of the solution which is covered for the commit. Wrapped in parenthesis. Multiple areas can be specified. "All" can be specified if the whole stack is affected by the commit | (infrastructure) |
+| Comment | A descriptive comment for what the commit contains |  |
+
+### Type
+
+
+### Scope
+
